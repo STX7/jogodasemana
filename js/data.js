@@ -877,6 +877,25 @@ const GAMES_DATA = [
     comments: [
     
     ]
+  },
+  {
+    id: "sons-of-the-forest",
+    title: "Sons Of The Forest",
+    genre: "Sobrevivência / Mundo Aberto / Multijogador / Cooperativo",
+    date: "2026-11-02",
+    chooser: "Gatólico",
+    participants: ["STX7", "Gatólico", "BuChuDin", "Gustvbr", "Mamaco gelado"],
+    specialParticipants: [],
+    platform: "PC",
+    rating: 4.5,
+    developer: "Endnight Games Ltd",
+    description: "Enviado para encontrar um bilionário desaparecido em uma ilha remota, você se vê em um inferno infestado de canibais. Crie itens, construa e lute para sobreviver, sozinho ou com amigos, neste novo e aterrorizante simulador de terror e sobrevivência em mundo aberto.",
+    banner: "img/sons-of-the-forest/banner.jpg",
+    gallery: ["img/sons-of-the-forest/20261102152126_1.jpg","img/sons-of-the-forest/20261102152149_1.jpg","img/sons-of-the-forest/20261103194957_1.jpg","img/sons-of-the-forest/20261104202305_1.jpg","img/sons-of-the-forest/20261108153645_1.jpg","img/sons-of-the-forest/20261108230620_1.jpg","img/sons-of-the-forest/20261108230623_1.jpg","img/sons-of-the-forest/20261108232240_1.jpg","img/sons-of-the-forest/20261108233019_1.jpg","img/sons-of-the-forest/20261109001645_1.jpg","img/sons-of-the-forest/20261109001706_1.jpg","img/sons-of-the-forest/20261109002958_1.jpg","img/sons-of-the-forest/20261109004334_1.jpg","img/sons-of-the-forest/20261109004335_1.jpg","img/sons-of-the-forest/20261109004323_1.jpg","img/sons-of-the-forest/20261109004413_1.jpg","img/sons-of-the-forest/20261109004451_1.jpg" ],
+    videoUrl: "",
+    comments: [
+    
+    ]
   }
 ];
 
